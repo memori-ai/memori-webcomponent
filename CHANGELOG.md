@@ -1,5 +1,12 @@
 
 
+## [9.2.1](https://github.com/memori-ai/memori-webcomponent/compare/v9.2.0...v9.2.1) (2026-12-01)
+
+
+### Maintenance
+
+* update memori-react to version 9.2.3 and i18next to version 26.7.2 ([b71909b](https://github.com/memori-ai/memori-webcomponent/commit/b71909b9c5d0dfe5de110db8d8b822345cbda7c9))
+
 ## [9.2.0](https://github.com/memori-ai/memori-webcomponent/compare/v9.1.7...v9.2.0) (2026-11-19)
 
 
