@@ -42,7 +42,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/runtime@npm:^7.10.2, @babel/runtime@npm:^7.11.2, @babel/runtime@npm:^7.13.10, @babel/runtime@npm:^7.14.5, @babel/runtime@npm:^7.16.7, @babel/runtime@npm:^7.17.2, @babel/runtime@npm:^7.18.9, @babel/runtime@npm:^7.20.1, @babel/runtime@npm:^7.20.6":
+"@babel/runtime@npm:^7.10.2, @babel/runtime@npm:^7.11.2, @babel/runtime@npm:^7.13.10, @babel/runtime@npm:^7.14.5, @babel/runtime@npm:^7.16.7, @babel/runtime@npm:^7.18.9, @babel/runtime@npm:^7.20.1, @babel/runtime@npm:^7.20.6":
   version: 7.20.6
   resolution: "@babel/runtime@npm:7.20.6"
   dependencies:
@@ -551,22 +551,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@memori.ai/memori-api-client@npm:6.24.1":
-  version: 6.24.1
-  resolution: "@memori.ai/memori-api-client@npm:6.24.1"
+"@memori.ai/memori-api-client@npm:6.28.0":
+  version: 6.28.0
+  resolution: "@memori.ai/memori-api-client@npm:6.28.0"
   dependencies:
     cross-fetch: ^3.1.5
   peerDependencies:
     typescript: ">=4.8"
-  checksum: 779d5c23fc746fdef21e903ac43755b941733304d83c0388bfdacdf042228856620c140a3c8d2df410ca1c44efa41b99bca6830c22095aed5c93b0e922a29336
+  checksum: 367a974b3fdc9978542b89138cccdd3a581e5cc51b5f6b516824d43021fb52f0b1a3bac4ed26462cc4fb22915d7e54c4c2f35ec857086414a180d0ec52ac61a7
   languageName: node
   linkType: hard
 
-"@memori.ai/memori-react@npm:9.2.0":
-  version: 9.2.0
-  resolution: "@memori.ai/memori-react@npm:9.2.0"
+"@memori.ai/memori-react@npm:9.2.3":
+  version: 9.2.3
+  resolution: "@memori.ai/memori-react@npm:9.2.3"
   dependencies:
-    "@memori.ai/memori-api-client": 6.24.1
+    "@memori.ai/memori-api-client": 6.28.0
     "@memori.ai/ui": 2.0.7
     "@nats-io/jetstream": ^3.4.0
     "@nats-io/nats-core": ^3.4.0
@@ -576,7 +576,7 @@ __metadata:
     classnames: 2.5.1
     dompurify: ^3.4.17
     ellipsed: 1.6.0
-    i18next: 22.0.6
+    i18next: 26.7.2
     katex: 0.18.10
     leaflet: ^1.9.4
     lil-gui: ^0.19.2
@@ -595,7 +595,7 @@ __metadata:
   peerDependencies:
     react: ">=17"
     typescript: ">=4.8"
-  checksum: 5df1cbf92086b7d8b3eaba1398842803e43cb4fae22a86fe5f51750e835f65cb71403c3bd6414ca25850ae524d5a28de3c641740d6eff44c62b2f4085159b66d
+  checksum: 3342f2c0f8002900867649b505239365ed51ca88ddf28c0ff5ec0c1f21b0eee75e3767b3466a982de1b3139fec0009c6cbcad5e3ec558a8e6c3c761eece379d5
   languageName: node
   linkType: hard
 
@@ -605,7 +605,7 @@ __metadata:
   dependencies:
     "@commitlint/cli": 17.3.0
     "@commitlint/config-conventional": 17.3.0
-    "@memori.ai/memori-react": 9.2.0
+    "@memori.ai/memori-react": 9.2.3
     "@nats-io/jetstream": ^3.4.0
     "@nats-io/nats-core": ^3.4.0
     "@parcel/packager-ts": 2.16.4
@@ -5874,12 +5874,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"i18next@npm:22.0.6":
-  version: 22.0.6
-  resolution: "i18next@npm:22.0.6"
-  dependencies:
-    "@babel/runtime": ^7.17.2
-  checksum: b9d20b8d6cdd16c38def15d4f1c5906418926412eafa7d582fbd8395618deb177e73bdc709559480de7e1a3281287b69665d6f7c2af8df791f10ea1dfd79cb79
+"i18next@npm:26.7.2":
+  version: 26.7.2
+  resolution: "i18next@npm:26.7.2"
+  peerDependencies:
+    typescript: ^5 || ^6 || ^7
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: d97dfcaa1519fd3487736d14e178efc18e76fa429c35c29d27f162e001d78af1abfff284f249dcef0da3c76620d4cbf42bc4cd98403823d774caa9acd6b34969
   languageName: node
   linkType: hard
 
